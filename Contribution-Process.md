@@ -1,10 +1,15 @@
 Following the dramatic situation at the 2018 Southfield District Event, I have decided to begin enforcement of a new policy regarding code changes. Starting immediately, the following controls will be implemented:
 
-<ol type="list">
-    <li>Git Flow</li>
-    <li>Code Review</li>
-    <li>Protected <code>master</code> branch</li>
-</ol>
+* [Git Flow](https://github.com/Robocubs/2018RobotCode/wiki/Contribution-Process#git-flow)
+    * [Usage](https://github.com/Robocubs/2018RobotCode/wiki/Contribution-Process#how-to-use-it)
+    * [Feature Enhancements](https://github.com/Robocubs/2018RobotCode/wiki/Contribution-Process#what-about-new-features)
+    * [Releases](https://github.com/Robocubs/2018RobotCode/wiki/Contribution-Process#and-releases-what-about-that)
+    * [Hotfixes](https://github.com/Robocubs/2018RobotCode/wiki/Contribution-Process#what-about-hotfixes)
+* [Code Review](https://github.com/Robocubs/2018RobotCode/wiki/Contribution-Process#code-review)
+    * [GitHub Resource: **Reviewing Proposed Changes in a Pull Request**](https://help.github.com/articles/reviewing-proposed-changes-in-a-pull-request)
+    * [GitHub Resource: **About Pull Request reviews**](https://help.github.com/articles/about-pull-request-reviews/)
+    * [GitHub Resource: **Viewing a pull request review**](https://help.github.com/articles/viewing-a-pull-request-review/)
+* [Protected `master` branch](https://github.com/Robocubs/2018RobotCode/wiki/Contribution-Process#protected-master-branch)
 
 # Git Flow
 
@@ -70,7 +75,7 @@ git branch -D hotfix_branch # Delete the hotfix branch.
 
 Above, I mentioned a process called code review. How do we do it?
 
-Well, using the Git Flow process, this is easy. When we want to merge a commit to the `develop` branch, we go to GitHub, create a pull request, and use the comment tools provided to address grievances. I don't want to go into too much detail, because the tools are continually improving. [Click here for more information on Code Review using GitHub.](https://help.github.com/articles/about-pull-request-reviews).
+Well, using the Git Flow process, this is easy. When we want to merge a commit to the `develop` branch, we go to GitHub, create a pull request, and use the comment tools provided to address grievances. I don't want to go into too much detail, because the tools are continually improving. In the Table of Contents above, I have included three links to GitHub's help pages which show how to make code reviews in pull requests.
 
 # Protected `master` Branch
 
