@@ -85,4 +85,4 @@ Any disallowed actions will be refused, and you will be told what went wrong.
 
 ---
 
-Thank you for reading. This is officially codified as repository policy as of Unix epoch `1520294399` (03/05/2018 11:59:59PM ETC).
+Thank you for reading. This is officially codified as repository policy as of Unix epoch `1520294399` (03/05/2018 11:59:59PM EST).
